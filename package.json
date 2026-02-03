@@ -13,7 +13,7 @@
   "license": "ISC",
   "dependencies": {
     "jquery": "^3.5.1",
-    "npm": "0.0.1-security"
+    "npm": "11.8.0"
   },
   "devDependencies": {
     "html-webpack-plugin": "^4.3.0",
